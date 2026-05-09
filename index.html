@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Марс</title>
+
+    <style>
+      
+    </style>
+</head>
+
+<body>
+      
+</div>
+
+    <h1>Хвилинка цікавого</h1>
+    <h2>Цікаві факти та теорії про планету Марс та інші цікавинки</h2>
+
+    <div class="mars-btn">
+        <a href="https://www.factday.net/3-4-20-cikavyx-faktiv-pro-mars.html"
+        kavyx-faktiv-pro-mars.html#google_vignette">Цікаві факти</a>
+        <a href="https://maxpolyakov.com/ua/tajemnytsia-chetvertoii-planety-1/">Теорії</a>
+      
+          <div class="cards">
+            <div class="card">
+                <img src="https://tse1.mm.bing.net/th/i
+d/OIP.40prwnYyfICBt3Xgolf8TQHaEK?
+rs=1&pid=ImgDetMain&o=7&rm=3"
+                    alt="Mars">
+                <p>ВЕЛИКА</p>
+            </div>
+
+            <div class="card">
+                <img src="https://img.freepik.com/free-photo/digital-art-moon-wallpaper_23-2150918835.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt="Mars">
+                <p>ЧЕРВОНА</p>
+            </div>
+
+            <div class="card">
+                <img src="https://wallpaper.forfun.com/fetch/25/25daefa60aae290c03606b14031b9009.jpeg"
+                    alt="Mars">
+                <p>ПЛАНЕТА</p>
+            </div>
+
+    </div>
+   
+
+<h2>🚀 Лідерборд марсоходів</h2>
+
+<div class="leaderboard">
+<table border="11">
+  <thead>
+    <tr>
+      
+      <th>Марсоход</th>
+      <th>Творець марсохода</th>
+      <th>Час роботи(діб)</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+
+<script>
+let rovers = [
+  { name: "Соджорнер", mission: "NASA", score: 85 },
+  { name: "Опортьюніті", mission: "NASA", score: 5252  },
+  { name: "Спірит", mission: "NASA", score: 2269 }
+];
+
+// сортировка
+rovers.sort((a, b) => b.score - a.score);
+
+let body = document.getElementById("tableBody");
+
+rovers.forEach((rover, index) => {
+  let medal = "";
+  if (index === 0) medal = "🥇";
+  else if (index === 1) medal = "🥈";
+  else if (index === 2) medal = "🥉";
+
+  let row = `
+    <tr>
+      <td>${medal} ${rover.name}</td>
+      <td>${rover.mission}</td>
+      <td>${rover.score}</td>
+    </tr>
+  `;
+  body.innerHTML += row;
+});
+
+</script>
+</div>
+<div
+<img src="https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/C5A1/production/_105639505_dd9ef9f6-3534-447d-87f8-6bc93a73de3f.jpg.webp"
+                    alt="Mars">
+</script>
+<h2>Мінігра </h2>
+  <title>Марс игра</title>
+<body>
+  <div class="game-container">
+    <h1>Здобувач ресурсів на Марсі</h1>
+<p>Ресурси: <span id="score">0</span></p>
+
+ 
+<p id="found">Натисни кнопку</p>
+
+<button class="btn-mars" onclick="getResource()">Здобути ресурс</button>
+<p id="found"></p>
+  <script src="game.js"></script>
+
+  <script src="script.js"></script>
+<link rel="stylesheet" href="style.css">
+</body>
+<footer class="footer-mars">
+  <img src="https://fact-news.com.ua/wp-content/uploads/4-4.jpg"
+              alt="Mars">
+             <p><div class="download">Скачати гру на тематику Марс:</p>
+            
+              <a href="https://store.steampowered.com/app/3215050/Surviving_Mars_Relaunched/"
+                    alt="Скачати гру на тематику Марс">
+            </a>
+          </div>
+        </footer>
+      </html>
